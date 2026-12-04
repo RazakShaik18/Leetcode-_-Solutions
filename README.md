@@ -268,6 +268,7 @@
 | [2367-number-of-arithmetic-triplets](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
 | [2396-strictly-palindromic-number](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/4014-minimum-total-price-after-applying-discounts/) | Medium |
 ## String
 | Problem Name | Difficulty |
@@ -313,6 +314,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3798-largest-even-number](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3798-largest-even-number/) | Easy |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |

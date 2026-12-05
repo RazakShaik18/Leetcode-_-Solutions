@@ -234,6 +234,7 @@
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3360-stone-removal-game](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3701-compute-alternating-sum](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3701-compute-alternating-sum/) | Easy |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3726-remove-zeros-in-decimal-representation/) | Easy |
 | [3925-concatenate-array-with-reverse](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3925-concatenate-array-with-reverse/) | Easy |
@@ -312,6 +313,7 @@
 | [2942-find-words-containing-character](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2942-find-words-containing-character/) | Easy |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3798-largest-even-number](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3798-largest-even-number/) | Easy |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
@@ -434,6 +436,7 @@
 | [0769-max-chunks-to-make-sorted](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/0769-max-chunks-to-make-sorted/) | Medium |
 | [0844-backspace-string-compare](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |

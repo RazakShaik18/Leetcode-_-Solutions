@@ -94,6 +94,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2057-smallest-index-with-equal-value](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2057-smallest-index-with-equal-value/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2148-count-elements-with-strictly-smaller-and-greater-elements/) | Easy |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2154-keep-multiplying-found-values-by-two/) | Easy |
 | [2239-find-closest-number-to-zero](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2239-find-closest-number-to-zero/) | Easy |
@@ -451,6 +452,7 @@
 | [0769-max-chunks-to-make-sorted](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/0769-max-chunks-to-make-sorted/) | Medium |
 | [0844-backspace-string-compare](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -637,6 +639,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0769-max-chunks-to-make-sorted](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/0769-max-chunks-to-make-sorted/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Bubble Sort
 | Problem Name | Difficulty |
 | ------- | ------- |

@@ -325,6 +325,7 @@
 | [2942-find-words-containing-character](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2942-find-words-containing-character/) | Easy |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3798-largest-even-number](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3798-largest-even-number/) | Easy |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
@@ -367,6 +368,7 @@
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3731-find-missing-elements](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3731-find-missing-elements/) | Easy |
 | [3790-smallest-all-ones-multiple](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3790-smallest-all-ones-multiple/) | Medium |
@@ -412,6 +414,7 @@
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3536-maximum-product-of-two-digits](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3536-maximum-product-of-two-digits/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3731-find-missing-elements](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3731-find-missing-elements/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3774-absolute-difference-between-maximum-and-minimum-k-elements/) | Easy |
@@ -535,6 +538,7 @@
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2148-count-elements-with-strictly-smaller-and-greater-elements/) | Easy |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [2833-furthest-point-from-origin](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2833-furthest-point-from-origin/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3978-unique-middle-element](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3978-unique-middle-element/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -564,6 +568,7 @@
 | [2567-minimum-score-by-changing-two-elements](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |

@@ -319,6 +319,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2262-total-appeal-of-a-string](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2409-count-days-spent-together](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2409-count-days-spent-together/) | Easy |
 | [2810-faulty-keyboard](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2810-faulty-keyboard/) | Easy |
 | [2833-furthest-point-from-origin](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2833-furthest-point-from-origin/) | Easy |
@@ -362,6 +363,7 @@
 | [1832-check-if-the-sentence-is-pangram](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [1995-count-special-quadruplets](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/1995-count-special-quadruplets/) | Easy |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2154-keep-multiplying-found-values-by-two/) | Easy |
+| [2262-total-appeal-of-a-string](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2367-number-of-arithmetic-triplets](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
 | [2475-number-of-unequal-triplets-in-array](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2475-number-of-unequal-triplets-in-array/) | Easy |
@@ -584,6 +586,7 @@
 | [0877-stone-game](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/0877-stone-game/) | Medium |
 | [1025-divisor-game](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/1025-divisor-game/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 ## Game Theory
 | Problem Name | Difficulty |

@@ -131,6 +131,7 @@
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3774-absolute-difference-between-maximum-and-minimum-k-elements/) | Easy |
 | [3788-maximum-score-of-a-split](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3788-maximum-score-of-a-split/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3903-smallest-stable-index-i/) | Easy |
@@ -247,6 +248,7 @@
 | [3561-resulting-string-after-adjacent-removals](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3701-compute-alternating-sum](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3701-compute-alternating-sum/) | Easy |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3726-remove-zeros-in-decimal-representation/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3925-concatenate-array-with-reverse](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3925-concatenate-array-with-reverse/) | Easy |
 | [3959-check-good-integer](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3959-check-good-integer/) | Easy |
 ## Two Pointers
@@ -377,6 +379,7 @@
 | [3718-smallest-missing-multiple-of-k](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3731-find-missing-elements](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3731-find-missing-elements/) | Easy |
 | [3790-smallest-all-ones-multiple](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3790-smallest-all-ones-multiple/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -423,6 +426,7 @@
 | [3731-find-missing-elements](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3731-find-missing-elements/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3774-absolute-difference-between-maximum-and-minimum-k-elements/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/4014-minimum-total-price-after-applying-discounts/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |

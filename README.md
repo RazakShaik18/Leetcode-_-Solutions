@@ -220,6 +220,7 @@
 | [3871-count-commas-in-range-ii](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3871-count-commas-in-range-ii/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [3908-valid-digit-number](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3908-valid-digit-number/) | Easy |
 | [3959-check-good-integer](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3959-check-good-integer/) | Easy |
 ## Simulation
@@ -249,6 +250,7 @@
 | [3701-compute-alternating-sum](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3701-compute-alternating-sum/) | Easy |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3726-remove-zeros-in-decimal-representation/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [3925-concatenate-array-with-reverse](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3925-concatenate-array-with-reverse/) | Easy |
 | [3959-check-good-integer](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3959-check-good-integer/) | Easy |
 ## Two Pointers
@@ -335,6 +337,7 @@
 | [3798-largest-even-number](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3798-largest-even-number/) | Easy |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |

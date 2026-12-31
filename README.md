@@ -808,4 +808,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/0014-longest-common-prefix/) | Easy |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->

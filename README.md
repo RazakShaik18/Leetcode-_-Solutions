@@ -784,6 +784,7 @@
 | [1211-queries-quality-and-percentage](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/1211-queries-quality-and-percentage/) | Easy |
 | [1280-students-and-examinations](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/1280-students-and-examinations/) | Easy |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/1378-replace-employee-id-with-the-unique-identifier/) | Easy |
+| [1393-capital-gainloss](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/1393-capital-gainloss/) | Medium |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/1581-customer-who-visited-but-did-not-make-any-transactions/) | Easy |
 | [1693-daily-leads-and-partners](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/1693-daily-leads-and-partners/) | Easy |
 | [3570-find-books-with-no-available-copies](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3570-find-books-with-no-available-copies/) | Easy |

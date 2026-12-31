@@ -778,6 +778,7 @@
 | [0601-human-traffic-of-stadium](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/0601-human-traffic-of-stadium/) | Hard |
 | [0607-sales-person](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/0607-sales-person/) | Easy |
 | [0610-triangle-judgement](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/0610-triangle-judgement/) | Easy |
+| [1045-customers-who-bought-all-products](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/1045-customers-who-bought-all-products/) | Medium |
 | [1068-product-sales-analysis-i](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/1068-product-sales-analysis-i/) | Easy |
 | [1084-sales-analysis-iii](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/1084-sales-analysis-iii/) | Easy |
 | [1193-monthly-transactions-i](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/1193-monthly-transactions-i/) | Medium |

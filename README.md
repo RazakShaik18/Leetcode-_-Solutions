@@ -41,6 +41,7 @@
 | [0347-top-k-frequent-elements](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0406-queue-reconstruction-by-height](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/0406-queue-reconstruction-by-height/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0414-third-maximum-number](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/0414-third-maximum-number/) | Easy |
 | [0442-find-all-duplicates-in-an-array](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
@@ -414,6 +415,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0389-find-the-difference](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/0389-find-the-difference/) | Easy |
+| [0406-queue-reconstruction-by-height](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/0406-queue-reconstruction-by-height/) | Medium |
 | [0414-third-maximum-number](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/0414-third-maximum-number/) | Easy |
 | [0442-find-all-duplicates-in-an-array](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
@@ -732,10 +734,12 @@
 ## Binary Indexed Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0406-queue-reconstruction-by-height](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/0406-queue-reconstruction-by-height/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 ## Segment Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0406-queue-reconstruction-by-height](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/0406-queue-reconstruction-by-height/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 ## Brainteaser
 | Problem Name | Difficulty |

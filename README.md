@@ -786,6 +786,7 @@
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/1378-replace-employee-id-with-the-unique-identifier/) | Easy |
 | [1393-capital-gainloss](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/1393-capital-gainloss/) | Medium |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/1581-customer-who-visited-but-did-not-make-any-transactions/) | Easy |
+| [1661-average-time-of-process-per-machine](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/1661-average-time-of-process-per-machine/) | Easy |
 | [1693-daily-leads-and-partners](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/1693-daily-leads-and-partners/) | Easy |
 | [3570-find-books-with-no-available-copies](https://github.com/skabdulrazak18-hue/Leetcode-_-Solutions/tree/main/3570-find-books-with-no-available-copies/) | Easy |
 ## Merge Sort
